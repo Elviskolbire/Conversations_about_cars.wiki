@@ -42,4 +42,4 @@ Migrate to a more scalable cloud hosting platform for better performance.
 Concluding Thoughts
 This project was a significant milestone in my journey as a backend developer. It allowed me to tackle real-world challenges, from templating and debugging to deployment. By focusing on backend functionality, I was able to build a reliable platform for car enthusiasts to engage in meaningful conversations.
 
-You can check out the live version [here][hosting](https://g9k-reliable-watt.circumeo-apps.net/) and explore the source code on my [GitHub](https://github.com/Elviskolbire/Conversations_about_cars/wiki). I welcome feedback and ideas for future enhancements!
+You can check out the live version [here][hosting](https://g9k-reliable-watt.circumeo-apps.net/) and explore the source code on my [GitHub](https://github.com/Elviskolbire/Conversations_about_cars). I welcome feedback and ideas for future enhancements!
